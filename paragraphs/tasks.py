@@ -122,7 +122,7 @@ def process_word_frequencies(self, submission_id):
         
         return {'error': error_msg}
 
-
+# Main Logic
 def extract_word_frequencies(text):
     """
     Extract word frequencies from a text string.
@@ -133,7 +133,7 @@ def extract_word_frequencies(text):
     Returns:
         dict: Dictionary mapping normalized words to their frequencies
     """
-    # Convert to lowercase and remove extra whitespace
+    # convert to lowercase and strip whitespace
     text = text.lower().strip()
     
     # Extract words using regex (letters, numbers, hyphens, underscores)

@@ -47,7 +47,7 @@ services:
       - DATABASE_URL=postgres://postgres:password@db:5432/textanalyzer
       - REDIS_URL=redis://redis:6379/0
 
-  # 5. Celery Beat (Task Scheduler - optional for your project)
+  # 5. Celery Beat 
   celery-beat:
     build: .
     command: celery -A textanalyzer beat --loglevel=info

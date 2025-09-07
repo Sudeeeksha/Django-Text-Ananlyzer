@@ -1,11 +1,10 @@
-# textanalyzer/urls.py
+# Root level URL configuration
 from django.contrib import admin
 from django.urls import path, include
 from django.http import JsonResponse
 
 
 def api_root(request):
-    """API root endpoint with available endpoints"""
     return JsonResponse({
         'message': 'Text Analyzer API',
         'version': '1.0',
